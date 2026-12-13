@@ -12,6 +12,6 @@
   <tr>
     <td><a href="mailto:appuafzal777@gmail.com">appuafzal777@gmail.com</a></td>
     <td><a href="https://leetcode.com/u/appuafzal777/">LeetCode</a></td>
-    <td><a href="https://afzal-basheer.vercel.app/">Portfolio</a></td>
+    <td><a href="https://afzalbasheer.vercel.app/">Portfolio</a></td>
   </tr>
 </table>
