@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./hackathon.jpeg" width="60%" height ="600" />
+  <img src="./hackathon.jpeg" width="80%" height ="600" />
   <!-- <img src="./new.jpg" width="40%" height ="600" /> -->
   <!-- <img src="./image.png" width="50%" height ="50%"  /> -->
 </p>
